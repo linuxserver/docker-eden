@@ -969,7 +969,7 @@ libsratom-0-0                                                                 0.
 libsrt1.5-gnutls                                                              1.5.4-1+deb13u1                               deb                         
 libssh-4                                                                      0.11.5-0+deb13u1                              deb                         
 libssh2-1t64                                                                  1.11.1-1+deb13u2                              deb                         
-libssl3t64                                                                    3.5.9-1~deb13u1                               deb                         
+libssl3t64                                                                    3.5.10-1~deb13u1                              deb                         
 libstartup-notification0                                                      0.12-8                                        deb                         
 libstdc++-14-dev                                                              14.2.0-19                                     deb                         
 libstdc++6                                                                    14.2.0-19                                     deb                         
@@ -1131,8 +1131,8 @@ nvidia-ml-py                                                                  13
 ocl-icd-libopencl1                                                            2.3.3-1                                       deb                         
 openbox                                                                       3.6.1-12+b2                                   deb                         
 openssh-client                                                                1:10.0p1-7+deb13u4                            deb                         
-openssl                                                                       3.5.9-1~deb13u1                               deb                         
-openssl-provider-legacy                                                       3.5.9-1~deb13u1                               deb                         
+openssl                                                                       3.5.10-1~deb13u1                              deb                         
+openssl-provider-legacy                                                       3.5.10-1~deb13u1                              deb                         
 opentelemetry-api                                                             1.45.2                                        python                      
 packaging                                                                     26.3                                          python                      
 passwd                                                                        1:4.17.4-2+deb13u1                            deb                         
