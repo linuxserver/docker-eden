@@ -37,7 +37,7 @@ RUN \
   rm -f \
     /opt/eden/shared/lib/libudev.so* && \
   find /opt/eden -type d -exec chmod go+rx {} + && \
-  printf '#!/bin/sh\n# sharun drops LD_PRELOAD unless told to keep it, and the Selkies gamepad interposer rides it\nSHARUN_ALLOW_LD_PRELOAD=1 exec /opt/eden/bin/eden "$@"\n' \
+  printf '#!/bin/sh\nXDG_DATA_DIRS="${XDG_DATA_DIRS:+$XDG_DATA_DIRS:}/usr/local/share:/usr/share:/etc" SHARUN_ALLOW_LD_PRELOAD=1 exec /opt/eden/bin/eden "$@"\n' \
     > /usr/bin/eden && \
   chmod +x \
     /usr/bin/eden && \

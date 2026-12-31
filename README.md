@@ -359,6 +359,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **31.12.26:** - Include /etc in XDG_DATA_DIRS in eden wrapper so sharun discovers NVIDIA Vulkan ICDs.
 * **04.12.26:** - Use upstream AppImage. Changes for Selkies 2.3.0.
 * **30.06.26:** - Optimize build to match PGO v3 builds for better performance.
 * **05.05.26:** - Rebase to Debian Trixie, build Eden from source, remove arm64 tag.

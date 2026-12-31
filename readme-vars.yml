@@ -86,6 +86,7 @@ init_diagram: |
   "eden:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "31.12.26:", desc: "Include /etc in XDG_DATA_DIRS in eden wrapper so sharun discovers NVIDIA Vulkan ICDs."}
   - {date: "04.12.26:", desc: "Use upstream AppImage. Changes for Selkies 2.3.0."}
   - {date: "30.06.26:", desc: "Optimize build to match PGO v3 builds for better performance."}
   - {date: "05.05.26:", desc: "Rebase to Debian Trixie, build Eden from source, remove arm64 tag."}
